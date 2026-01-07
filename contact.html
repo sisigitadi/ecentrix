@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request Demo | eCentrix</title>
+  <meta name="description" content="Request demo eCentrix. Hubungi tim sales untuk solusi contact center, omnichannel, collection, CRM, dan automation." />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">eCentrix <span class="logo-sub">PT Intelix Global Crossing</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="about.html">Tentang</a></li>
+        <li><a href="services.html">Solusi</a></li>
+        <li><a href="contact.html">Kontak</a></li>
+      </ul>
+      <button class="cta-button" onclick="location.href='contact.html'">Mulai</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact-section">
+      <h1>Request Demo</h1>
+      <p>Sampaikan kebutuhan singkat Anda. Tim kami akan menghubungi untuk diskusi dan penjadwalan demo.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2>Sales Contact</h2>
+          <p><strong>Phone:</strong> (021) 5082-5290</p>
+          <p><strong>Sales:</strong> 0811-888-7162</p>
+          <p><strong>Email:</strong> sales@ecentrix.co.id</p>
+          <p><strong>HQ:</strong> Jl. Nangka No. 87, Tanjung Barat, Jakarta Selatan</p>
+          <p class="small">Form ini dummy. Untuk produksi, form dapat diarahkan ke CRM/ticketing dan ditambah consent PDP.</p>
+        </div>
+
+        <form id="contact-form" class="contact-form">
+          <div class="form-group">
+            <label for="name">Nama</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="company">Perusahaan</label>
+            <input type="text" id="company" name="company" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">No HP</label>
+            <input type="tel" id="phone" name="phone" placeholder="08xxxxxxxxxx" required>
+          </div>
+
+          <div class="form-group">
+            <label for="interest">Minat Produk</label>
+            <select id="interest" name="interest" required>
+              <option value="OMNICHANNEL">OMNICHANNEL</option>
+              <option value="INBOUND">INBOUND</option>
+              <option value="TELEMARKETING">TELEMARKETING</option>
+              <option value="CRM">CRM</option>
+              <option value="COLLECTION">COLLECTION</option>
+              <option value="HEALTHCARE">HEALTHCARE</option>
+              <option value="MOBILE ON BOARDING">MOBILE ON BOARDING</option>
+              <option value="VIDEO CALL FOR CONTACT CENTER">VIDEO CALL FOR CONTACT CENTER</option>
+              <option value="ROBOCALL GEN AI">ROBOCALL GEN AI</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Kebutuhan Singkat</label>
+            <textarea id="message" name="message" rows="6" placeholder="Contoh: channel yang digunakan, jumlah agent, volume harian, integrasi sistem" required></textarea>
+          </div>
+
+          <button type="submit" class="button">Kirim Request</button>
+          <p class="small">Dengan mengirim form, Anda menyetujui pemrosesan data untuk kebutuhan tindak lanjut demo.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <p>&copy;&nbsp;2026&nbsp;eCentrix. Semua hak dilindungi.</p>
+      <p>
+        <a href="contact.html">Kontak</a> |
+        <a href="about.html">Tentang</a> |
+        <a href="services.html">Layanan</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    const form = document.getElementById('contact-form');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      alert('Terima kasih! Request demo Anda sudah kami terima.');
+      form.reset();
+    });
+  </script>
+</body>
+</html>
